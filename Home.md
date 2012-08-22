@@ -1,8 +1,13 @@
 Welcome to the coq-ext-lib wiki!
 
 # What should be in such a library? 
+- We could start with data-structure libraries. A decent replacement to List, ListTheory inspired by what is done in ssreflect [seq](http://ssr.msr-inria.inria.fr/~hudson/current/seq.html).
+- However, providing a duplicate of the whole standard library is most certainly a bad idea. We could focus on data-structures (and algorithms) that are often handy in programing languages research. (Non exhaustive list include: lists, heterogeneous lists, maps, sets...)
 
 # What should not be in such a library? 
+- The whole standard library
+
+# What is the best way to contribute to such a library?
 
 # What is the official style?
 
