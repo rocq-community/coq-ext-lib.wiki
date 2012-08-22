@@ -53,5 +53,5 @@ Later in that thread, Hugo Herbelin answered:
 > have converged to something comprehensive and useful for everyone.
 
 
-# What kind of (backward/forward) compatibility do we want to ensure ?
+# What kind of (backward/forward) compatibility do we want to ensure?
 
