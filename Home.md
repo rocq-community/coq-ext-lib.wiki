@@ -65,7 +65,7 @@ Later in that thread, Hugo Herbelin answered:
 
 # What kind of development model? 
 
-In the aforementioned coq-club thread, Thomas Braibant said:
+Thomas Braibant started the aforementioned coq-club thread saying:
 
 > We think that the community could profit from a repository for such
 > extensions, to gather lemmas that could be useful to other people.
@@ -84,7 +84,7 @@ and Guillaume Melquiond answered:
 
 > There exist some other initiatives of this kind for other languages and
 > it might be worth looking at them. I will only talk about my own
-> experience with the Boost project [1]. Boost is a C++ repository that
+> experience with the Boost project. Boost is a C++ repository that
 > was created to account for all the features that did not make it into
 > the original ISO/C++ standard library (named STL in the following). It
 > is also released a bit more often than the STL so that it helps bring
@@ -119,7 +119,7 @@ and Guillaume Melquiond answered:
 > journals.
 >
 > So Boost isn't what you had in mind, since it is aimed at whole
-> contributions rather than small additions [2]. But I think it is worth
+> contributions rather than small additions. But I think it is worth
 > keeping such a model in mind, since it is rather successful (one million
 > downloads per month, not counting alternate packaging like deb/rpm/...,
 > and repository accesses) and it has a major impact on the language: it
