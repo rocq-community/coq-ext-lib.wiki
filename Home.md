@@ -1,5 +1,8 @@
 Welcome to the coq-ext-lib wiki!
 
+# Why a GitHub project for such a library?
+Easy to commit to. Central repository (avoid having several different, and incompatible, yet related contributions). 
+
 # What should be in such a library? 
 - We could start with data-structure libraries. A decent replacement to List, ListTheory inspired by what is done in ssreflect [seq](http://ssr.msr-inria.inria.fr/~hudson/current/seq.html).
 - However, providing a duplicate of the whole standard library is most certainly a bad idea. We could focus on data-structures (and algorithms) that are often handy in programing languages research. (Non exhaustive list include: lists, heterogeneous lists, maps, sets...)
