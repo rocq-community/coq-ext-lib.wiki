@@ -131,4 +131,6 @@ and Guillaume Melquiond answered:
 
 Note that the development of the ssreflect library is more like the Boost development model: a coherent library, built over years by a small team.
 
-Also, remark that building such coherent libraries may have a profond impact on the definition of Coq itself. For instance, ssreflect provides a complete and coherent set of tactics that can be used in replacement of usual Coq tactics.  
+Also, remark that building such coherent libraries may have a profond impact on the definition of Coq itself. For instance, ssreflect provides a complete and coherent set of tactics that can be used in replacement of usual Coq tactics. 
+
+Yet, ssreflect may not be the right compromise to use Coq in a PL context. 
