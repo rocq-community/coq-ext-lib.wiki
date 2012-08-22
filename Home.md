@@ -1,4 +1,4 @@
-Welcome to the coq-ext-lib wiki!
+Coq-ext-lib is a project to improve on Coq standard library. 
 
 # Why a GitHub project for such a library?
 Easy to commit to. Central repository (avoid having several different, and incompatible, yet related contributions). 
