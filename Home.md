@@ -3,6 +3,12 @@ Coq-ext-lib is a project to improve on Coq standard library.
 # Why a GitHub project for such a library?
 Easy to commit to. Central repository (avoid having several different, and incompatible, yet related contributions). 
 
+# Motivations
+Why use Coq at all? 
+- **Proving** Coq is a proof assistant to develop machine checkable proofs.
+- **Programming** Coq is a powerful programming language.
+This library is aimed at both of these goals. Much of it is inspired by Haskell and it makes extensive use of type classes. The proving is done in a slightly more "after-the-fact" style. I don't feel that this is ideal in all instances, but it seems to be desireable from an engineering standpoint since programmatically manipulating proof objects is expensive.
+
 # What should be in such a library? 
 - We could start with data-structure libraries. A decent replacement to List, ListTheory inspired by what is done in ssreflect [seq](http://ssr.msr-inria.inria.fr/~hudson/current/seq.html).
 - However, providing a duplicate of the whole standard library is most certainly a bad idea. We could focus on data-structures (and algorithms) that are often handy in programing languages research. (Non exhaustive list include: lists, heterogeneous lists, maps, sets...)
