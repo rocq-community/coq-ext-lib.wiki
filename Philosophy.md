@@ -37,6 +37,7 @@ This enables users to use custom implementations and retain all the properties a
 
 # Alternatives
 There are numerous alternative approaches that could have been used.
+
 1. **Modules** are the traditional abstraction in Coq, i.e. they are the way that the standard library implements structures like finite maps, sets, etc. They are second-class in Coq meaning that the language used to manipulate them is different than the language used for manipulating normal values (like natural numbers, etc.).
    1. Modules are very nice because they provide isolated name spaces and are convenient to program with because they have signatures that hide internal definitions.
    2. The second class nature makes them difficult to use and less powerful than is necessary in some cases, for example, constructing finite maps where the key type comes from a data structure is not possible.
