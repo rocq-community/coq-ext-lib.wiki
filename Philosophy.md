@@ -40,8 +40,6 @@ There are numerous alternative approaches that could have been used.
 
 1. **Modules** are the traditional abstraction in Coq, i.e. they are the way that the standard library implements structures like finite maps, sets, etc. They are second-class in Coq meaning that the language used to manipulate them is different than the language used for manipulating normal values (like natural numbers, etc.).
    1. Modules are very nice because they provide isolated name spaces and are convenient to program with because they have signatures that hide internal definitions.
-   2. The second class nature makes them difficult to use and less powerful than is necessary in some cases, for example, constructing finite maps where the key type comes from a data structure is not possible.
+   2. The second class nature makes them difficult to use and less powerful than is necessary in some cases, for example, constructing finite maps where the key type comes from a data structure is not possible. See, for example, [Toward a verified relational database management system](http://dl.acm.org/citation.cfm?id=1706329)
    3. It is often desirable to prove properties over the course of several files and keep an abstract type of the type that you are working with. To achieve this, files often need to include boiler plate to use functors which need to be instantiated consistently to ensure getting the appropriate facts about the appropriate types.
 I believe that the later two of these points make second-class modules a poor abstraction mechanism when compared to first-class alternatives.
-
-(GMM: Other alternatives that we considered)
