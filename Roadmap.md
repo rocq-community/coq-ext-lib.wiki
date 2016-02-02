@@ -1,6 +1,14 @@
-At the moment, this library is mostly growing organically within the realm of Harvard University's Maxwell Dworkin 309, predominantly by the students of Greg Morrisett. The roadmap for things:
+The roadmap for things to come.
 
-# Version 0.2 (coming soon)
+# Future
+- Universe polymorphic versions of the core data types, e.g. list, option, pair, etc.
+- Functorized versions of the core data types that can be used in cases where fresh universes are necessary but you don't want to use universe polymorphic versions.
+- **Speculative**: the ```type``` class is meant to provide a setoid interface to every type. It needs some work though.
+
+# Current Development
+- At the moment, this library is growing organically from the development of the mirror-core library.
+
+# Version 0.2
 - Re-organization of the library structure
   - Structures contains interfaces
   - Data contains implementations
